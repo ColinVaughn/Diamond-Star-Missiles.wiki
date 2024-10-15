@@ -15,3 +15,45 @@ This segment can have different amount of engines, cones whatever you will just 
   ]
 ```
 Body.
+```json
+{
+  "body_segments": [
+    {
+      "name": "FuelTank1",
+      "type": "fuel_tank",
+      "diameter": 2.0,
+      "height": 5.0,
+      "volume": 500.0,
+      "fuel_type": {
+        "oxidizer": true,
+        "fuel": false
+      }
+    },
+    {
+      "name": "FuelTank2",
+      "type": "fuel_tank",
+      "diameter": 2.5,
+      "height": 6.0,
+      "volume": 600.0,
+      "fuel_type": {
+        "oxidizer": false,
+        "fuel": true
+      }
+    },
+    {
+      "name": "Separator1",
+      "type": "separator",
+      "diameter": 2.0,
+      "height": 1.5,
+      "separator_type": "horizontal"
+    },
+    {
+      "name": "Separator2",
+      "type": "separator",
+      "diameter": 2.0,
+      "height": 1.5,
+      "separator_type": "vertical"
+    }
+  ]
+}
+```
