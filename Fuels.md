@@ -1,3 +1,5 @@
+We will support Liquid Fuels, Hypergolic, Solid, and Hybrid
+
 ```json
 "fuels": [
     {
