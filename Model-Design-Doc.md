@@ -1,10 +1,13 @@
-Models for Diamond Star Missile will be separated into sections. Engine Segment, Body (Fuel tanks, Seperators ETC), and payload.
+# Diamond Star Missile Model Structure
 
+The **Diamond Star Missile** is divided into several key segments, each of which is modeled and configured through JSON files. These segments include the **Engine Section**, **Body Section**, and **Payload Section**. Each section has its own unique characteristics and parameters.
 
-Engine Segment.
-This segment can have different amount of engines, cones whatever you will just use a Json to commit it.
+## Engine Section
+
+The **Engine Section** contains different types of engines, each with varying specifications. These engines define the primary propulsion of the missile. JSON files for the engine section allow flexibility in defining the number, size, type, and thrust capacity of engines.
+
+### Example Engine Section JSON
 ```json
-{
 {
   "engine_segments": [
     {
@@ -54,9 +57,21 @@ This segment can have different amount of engines, cones whatever you will just 
     }
   ]
 }
-
 ```
-Body.
+
+### Key Parameters:
+- **name**: The identifier for the engine or stage.
+- **amount_of_engines**: Number of engines in the segment.
+- **height/diameter**: Physical dimensions of the engine segment.
+- **mass**: Weight of the engine (in kilograms).
+- **total_thrust**: Thrust generated (in MN or equivalent unit).
+- **engine_type**: Type of propulsion used (liquid, aerospike, xenon, nuclear, cold gas, etc.).
+
+## Body Section
+
+The **Body Section** includes components such as **Fuel Tanks**, **Separators**, **Fairings**, and **Adaptors**. These elements define the structure, fuel storage, and separation mechanisms of the missile.
+
+### Example Body Section JSON
 ```json
 {
   "body_segments": [
@@ -99,8 +114,36 @@ Body.
       "height": 1.5,
       "mass": 200000,
       "separator_type": "vertical"
+    },
+    {
+      "name": "Fairing1",
+      "type": "fairing",
+      "diameter": 2.0,
+      "height": 3.0,
+      "mass": 50000,
+      "fairing_type": "standard"
+    },
+    {
+      "name": "Adaptor1",
+      "type": "adaptor",
+      "bottom_diameter": 2.0,
+      "top_diameter": 6.0,
+      "height": 2.0,
+      "mass": 100000
     }
   ]
 }
-
 ```
+
+### Key Parameters:
+- **name**: Identifier for the body segment (fuel tank, separator, etc.).
+- **type**: Type of the segment (fuel_tank, separator, fairing, adaptor).
+- **diameter/height**: Dimensions of the segment.
+- **mass**: Weight of the body segment.
+- **volume** (for fuel tanks): Fuel capacity.
+- **fuel_type** (for fuel tanks): Specifies whether it carries oxidizer, fuel, or both.
+- **separator_type** (for separators): Defines the separation type (horizontal or vertical).
+- **fairing_type** (for fairings): Specifies the fairing design.
+- **bottom_diameter/top_diameter** (for adaptors): Diameter measurements to connect different stages.
+
+---
