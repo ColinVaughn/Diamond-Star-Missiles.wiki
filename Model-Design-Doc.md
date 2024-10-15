@@ -4,7 +4,6 @@ Models for Diamond Star Missile will be separated into sections. Engine Segment,
 Engine Segment.
 This segment can have different amount of engines, cones whatever you will just use a Json to commit it.
 ```json
-{
   "engine_segments": [
     {
       "name": "S-5 First Stage",
@@ -14,6 +13,5 @@ This segment can have different amount of engines, cones whatever you will just 
       "total_thrust": 34.5
     }
   ]
-}
 ```
 Body.
