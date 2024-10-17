@@ -12,6 +12,8 @@
   - Fluid
   - Gas
   - Thermal
+- ❌ **Launch Pad** 
+- ❌ **more stuff** 
 - **Machines**
   - ❌**Liquid Oxygen Machines**
     - Compressor
