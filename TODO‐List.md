@@ -5,8 +5,8 @@
 
 ## Models
 - ✅ **Distillation Tower - Fuel Refiner**
-- ❌ **Storage Tanks**
-  - Cryogenic Tanks
+- **Storage Tanks 0/1**
+  - ❌Cryogenic Tanks
 - ❌ **Cables (0/4)** 
   - Electricity
   - Fluid
