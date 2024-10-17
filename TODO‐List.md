@@ -17,7 +17,7 @@
 - **Machines**
   - **Liquid Oxygen Machines (0/3)**
     - ❌Compressor
-    - ❌Separator/Turbine
+    - ❌Liquefier 
     - ❌Distillation Tower
     - **Process Diagram:**  
       ![Process Image](https://github.com/user-attachments/assets/ca1a718f-373d-45cf-94f4-86d24f1f4835)
