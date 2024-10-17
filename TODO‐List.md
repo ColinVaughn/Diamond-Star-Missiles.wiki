@@ -18,4 +18,4 @@
     - Separator/Turbine
     - Distillation Tower
     - **Process Diagram:**  
-      ![Process Image](https://github.com/user-attachments/assets/a5554a16-f1cc-48f7-9c34-f97fc3719019)
+      ![Process Image](![image](https://github.com/user-attachments/assets/41fb5456-41f3-4a91-91b3-32723103a076))
