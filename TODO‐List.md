@@ -12,8 +12,8 @@
   - Fluid
   - Gas
   - Thermal
-- ❌ **Machines**
-  - **Liquid Oxygen Machines**
+- **Machines**
+  - ❌**Liquid Oxygen Machines**
     - Compressor
     - Separator/Turbine
     - Distillation Tower
