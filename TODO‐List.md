@@ -7,7 +7,7 @@
 - ✅ **Distillation Tower - Fuel Refiner**
 - ❌ **Storage Tanks**
   - Cryogenic Tanks
-- ❌ **Cables** 
+- ❌ **Cables (0/4)** 
   - Electricity
   - Fluid
   - Gas
@@ -15,9 +15,9 @@
 - ❌ **Launch Pad** 
 - ❌ **more stuff** 
 - **Machines**
-  - ❌**Liquid Oxygen Machines**
-    - Compressor
-    - Separator/Turbine
-    - Distillation Tower
+  - **Liquid Oxygen Machines (0/3)**
+    - ❌Compressor
+    - ❌Separator/Turbine
+    - ❌Distillation Tower
     - **Process Diagram:**  
       ![Process Image](https://github.com/user-attachments/assets/ca1a718f-373d-45cf-94f4-86d24f1f4835)
