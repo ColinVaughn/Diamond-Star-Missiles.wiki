@@ -10,6 +10,7 @@ Here's a more organized and polished version of your GitHub wiki TODO page in ma
 ## Models
 - ✅ **Distillation Tower - Fuel Refiner**
 - ❌ **Storage Tanks**
+  - Cryogenic Tanks
 - ❌ **Cables** 
   - Electricity
   - Fluid
