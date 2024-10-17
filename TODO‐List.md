@@ -1,7 +1,3 @@
-Here's a more organized and polished version of your GitHub wiki TODO page in markdown format:
-
----
-
 # TODO List
 
 ## Code
@@ -17,8 +13,9 @@ Here's a more organized and polished version of your GitHub wiki TODO page in ma
   - Gas
   - Thermal
 - ❌ **Machines**
-  - (Details or types of machines can be added here)
-
----
-
-I added more structure with bullet points for cables and machines. You can further expand the machines section with specific items or descriptions as needed.
+  - **Liquid Oxygen Machines**
+    - Compressor
+    - Separator/Turbine
+    - Distillation Tower
+    - **Process Diagram:**  
+      ![Process Image](https://github.com/user-attachments/assets/a5554a16-f1cc-48f7-9c34-f97fc3719019)
